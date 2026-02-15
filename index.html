@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Valentine Surprise</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Dancing+Script:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="love-rain"></div>
+    <div class="container">
+      <div id="step1" class="step">
+        <h1>hay tuan princess, tulis nama mu terlebih dahulu</h1>
+        <input type="text" id="nameInput" placeholder="Nama kamu..." />
+        <button id="submitName">Submit</button>
+      </div>
+      <div id="step2" class="step hidden">
+        <h1 id="greeting"></h1>
+        <button id="askButton">ya apa</button>
+      </div>
+      <div id="step3" class="step hidden">
+        <h1>apakah kamu mau menjadi satu satunya milikku?</h1>
+        <button id="yesButton">ya</button>
+        <button id="noButton">tidak</button>
+      </div>
+      <div id="step4" class="step hidden">
+        <h1>selamatt kamu milikku selamanya</h1>
+        <button id="nextButton">selanjutnya</button>
+      </div>
+    </div>
+    <div class="floating-hearts">
+      <div class="heart">❤️</div>
+      <div class="heart">💖</div>
+      <div class="heart">💕</div>
+      <div class="heart">💗</div>
+      <div class="heart">💓</div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
